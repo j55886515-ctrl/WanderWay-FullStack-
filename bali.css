@@ -1,0 +1,217 @@
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #dceee5;
+}
+
+header {
+    background-color: #176b50;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+header h1 {
+    font-size: 38px;
+}
+
+header p {
+    font-size: 20px;
+}
+
+header a {
+    display: inline-block;
+    background-color: white;
+    color: #176b50;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.bali-hero {
+    background-color: white;
+    text-align: center;
+    padding: 35px;
+    margin: 25px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px gray;
+}
+
+.bali-hero img {
+    width: 85%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.bali-hero h2 {
+    color: #176b50;
+    font-size: 32px;
+}
+
+.bali-hero p {
+    color: #426b58;
+    font-size: 18px;
+}
+
+.about-bali {
+    background-color: #edf7f0;
+    padding: 35px;
+    margin: 25px 0;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.about-bali h2 {
+    color: #176b50;
+    font-size: 30px;
+}
+
+.about-bali p {
+    color: #426b58;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 850px;
+    margin: auto;
+}
+
+.attractions {
+    background-color: #edf7f0;
+    padding: 35px;
+    margin: 25px 0;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.attractions h2 {
+    color: #176b50;
+    font-size: 30px;
+}
+
+.attraction-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 25px;
+}
+
+.attraction-card {
+    width: 32%;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px gray;
+    transition: 0.3s;
+}
+
+.attraction-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.attraction-card h3 {
+    color: #176b50;
+}
+
+.attraction-card p {
+    color: #426b58;
+    padding: 0 12px 15px;
+}
+
+.attraction-card:hover {
+    transform: translateY(-8px);
+}
+
+.best-time {
+    background-color: white;
+    padding: 35px;
+    margin: 25px 0;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px gray;
+}
+
+.best-time h2 {
+    color: #176b50;
+    font-size: 30px;
+}
+
+.season-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.season-container div {
+    background-color: #edf7f0;
+    padding: 20px;
+    width: 40%;
+    border-radius: 12px;
+}
+
+.season-container h3 {
+    color: #176b50;
+}
+
+.season-container p {
+    color: #426b58;
+    line-height: 1.5;
+}
+
+.travel-tips {
+    background-color: #edf7f0;
+    padding: 35px;
+    margin: 25px 0;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.travel-tips h2 {
+    color: #176b50;
+    font-size: 30px;
+}
+
+.travel-tips ul {
+    list-style: none;
+    padding: 0;
+}
+
+.travel-tips li {
+    background-color: white;
+    color: #426b58;
+    padding: 15px;
+    margin: 12px auto;
+    max-width: 600px;
+    border-radius: 8px;
+    font-size: 17px;
+}
+
+footer {
+    background-color: #176b50;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+footer h3 {
+    font-size: 26px;
+}
+
+footer a {
+    display: inline-block;
+    color: #176b50;
+    background-color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 10px;
+}
+
+footer a:hover {
+    background-color: #c9e8d5;
+}

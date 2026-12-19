@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="assets/js/site-ui.js" defer></script>
+    <title>WanderWay - Sign Up</title>
+    <link rel="stylesheet" href="signup.css">
+    <script src="assets/js/api.js" defer></script>
+    <script src="assets/js/auth-ui.js" defer></script>
+    <script src="signup.js" defer></script>
+    <link rel="stylesheet" href="assets/css/site-ui.css">
+</head>
+
+<body>
+
+    <div class="signup-container">
+
+        <h1 class="logo" aria-label="WanderWay home">Wander<span>Way</span></h1>
+        <h2>Create Your Account</h2>
+        <p>Start your journey with us!</p>
+
+       
+<form id="signupForm">
+
+    <input type="text" id="fullName" placeholder="Enter your Full Name" required>
+
+    <input type="email" id="email" placeholder="Enter your Email" required>
+
+    
+<div class="password-field">
+    <input type="password" id="password" placeholder="Create Password" required>
+    <button type="button" class="toggle-password" onclick="togglePassword('password', this)">Show</button>
+</div>
+
+<div class="password-field">
+    <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+    <button type="button" class="toggle-password" onclick="togglePassword('confirmPassword', this)">Show</button>
+</div>
+
+
+    <p id="signupMessage"></p>
+
+    <button type="submit">Sign Up</button>
+
+</form>
+
+
+        <p>Already have an account? <a href="login.html">Login</a></p>
+
+        <a href="index.html">Back to Home</a>
+
+    </div>
+
+</body>
+</html>

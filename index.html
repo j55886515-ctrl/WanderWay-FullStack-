@@ -1,0 +1,563 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="assets/js/site-ui.js" defer></script>
+
+    <title>WanderWay - Explore the World</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="assets/js/api.js" defer></script>    <script src="assets/js/auth-ui.js" defer></script>    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="assets/css/site-ui.css">
+</head>
+
+<body>
+
+   
+<header class="main-header">
+
+    <a href="#home" class="logo" aria-label="WanderWay home">Wander<span>Way</span></a>
+
+    <nav class="main-nav">
+
+        <a href="#home">Home</a>
+
+        <a href="destinations.html">Destinations</a>
+
+        <a href="packages.html">Packages</a>
+
+        <div class="nav-dropdown">
+            <a href="#" class="dropdown-toggle">Plan Trip ▾</a>
+            <div class="dropdown-menu">
+                <a href="smart-planner.html">Smart Planner</a>
+                <a href="tour-guides.html">Tour Guides</a>
+            </div>
+        </div>
+
+        <div class="nav-dropdown">
+            <a href="#" class="dropdown-toggle">Travel ▾</a>
+            <div class="dropdown-menu">
+                <a href="flights.html">Flights</a>
+                <a href="stays.html">Stays</a>
+                <a href="travel-guide.html">Travel Guide</a>
+                <a href="travel-tools.html">Travel Tools</a>
+            </div>
+        </div>
+
+        <div class="nav-dropdown">
+            <a href="#" class="dropdown-toggle">More ▾</a>
+            <div class="dropdown-menu">
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                <a href="contact.html">Contact Form</a>
+                <a href="#feedbackForm">Feedback</a>
+
+                <a href="profile.html" id="profileNav" hidden>My Profile</a>
+
+                <a href="login.html" id="loginNav">Login</a>
+                <a href="signup.html" id="signupNav">Sign Up</a>
+
+                <span id="welcomeUser" hidden></span>
+
+                <button id="logoutBtn" class="logout-btn" hidden>
+                    Logout
+                </button>
+            </div>
+        </div>
+
+    </nav>
+
+</header>
+
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+
+        <div class="hero-content">
+
+            <p class="hero-tag">YOUR JOURNEY BEGINS HERE</p>
+
+            <h1>Explore the World,<br>
+                Discover Yourself.</h1>
+
+            <p>
+                Discover breathtaking destinations, plan unforgettable
+                journeys and create beautiful memories with WanderWay.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="destinations.html" class="primary-btn">
+                    Explore Destinations
+                </a>
+
+                <a href="smart-planner.html" class="hero-btn secondary-btn">
+    Start Planning
+</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+
+        <div class="section-heading">
+            <p class="section-tag">ABOUT US</p>
+            <h2>Your World of Travel Starts Here</h2>
+        </div>
+
+        <p>
+            WanderWay is your travel discovery companion.
+            From peaceful beaches and beautiful mountains to
+            exciting cities and cultural experiences, discover
+            destinations from around the world and plan your
+            next unforgettable adventure.
+        </p>
+
+    </section>
+
+
+    <!-- Destination Search -->
+    <section class="search-section">
+
+        <div class="search-content">
+            <p class="section-tag">FIND YOUR NEXT ADVENTURE</p>
+
+            <h2>Where Do You Want to Go?</h2>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search your destination..."
+                >
+
+                <button onclick="searchDestination()">Search</button>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Explore by Category -->
+    <section id="categories" class="category-section">
+
+        <div class="section-heading">
+            <p class="section-tag">TRAVEL YOUR WAY</p>
+            <h2>Explore by Experience</h2>
+            <p>Choose the kind of adventure you love.</p>
+        </div>
+
+        <div class="category-container">
+
+            <a href="destinations.html?experience=beach" class="category-card">
+    <span>🏖️</span>
+    <h3>Beach Holidays</h3>
+    <p>Relax by beautiful beaches and clear waters.</p>
+</a>
+            <a href="destinations.html?experience=mountain" class="category-card">
+    <span>🏔️</span>
+    <h3>Mountain Trips</h3>
+    <p>Discover peaceful mountains and scenic views.</p>
+</a>
+
+           <a href="destinations.html?experience=city" class="category-card">
+    <span>🏙️</span>
+    <h3>City Experiences</h3>
+    <p>Explore exciting cities and modern attractions.</p>
+</a>
+
+           <a href="destinations.html?experience=culture" class="category-card">
+    <span>🏛️</span>
+    <h3>History & Heritage</h3>
+    <p>Experience historical places and traditions.</p>
+</a>
+
+            <a href="destinations.html?experience=nature" class="category-card">
+    <span>🌿</span>
+    <h3>Nature & Wildlife</h3>
+    <p>Connect with nature and explore wildlife.</p>
+</a>
+
+            <a href="destinations.html?experience=culture" class="category-card">
+    <span>🎭</span>
+    <h3>Culture & Traditions</h3>
+    <p>Discover local culture, food and festivals.</p>
+</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Featured Destinations -->
+    <section id="destinations" class="featured-section">
+
+        <div class="section-heading">
+            <p class="section-tag">POPULAR PLACES</p>
+            <h2>Featured Destinations</h2>
+            <p>Explore some of the world's most beautiful places.</p>
+        </div>
+
+        <div class="destination-container">
+
+            <div class="destination-card">
+                <img
+                    src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34"
+                    alt="Paris"
+                >
+                <h3>Paris, France</h3>
+                <p>Discover romance, art and iconic landmarks.</p>
+                <a href="paris.html" class="details-btn">Explore More</a>
+            </div>
+
+            <div class="destination-card">
+                <img
+                    src="https://images.unsplash.com/photo-1537996194471-e657df975ab4"
+                    alt="Bali"
+                >
+                <h3>Bali, Indonesia</h3>
+                <p>Experience tropical beaches and peaceful nature.</p>
+                <a href="bali.html" class="details-btn">Explore More</a>
+            </div>
+
+            <div class="destination-card">
+                <img
+                    src="https://images.unsplash.com/photo-1517154421773-0529f29ea451"
+                    alt="South Korea"
+                >
+                <h3>South Korea</h3>
+                <p>Explore modern cities and rich Korean culture.</p>
+                <a href="south-korea.html" class="details-btn">Explore More</a>
+            </div>
+
+            <div class="destination-card">
+                <img
+                    src="https://images.unsplash.com/photo-1528181304800-259b08848526"
+                    alt="Thailand"
+                >
+                <h3>Thailand</h3>
+                <p>Discover beautiful islands and vibrant culture.</p>
+                <a href="thailand.html" class="details-btn">Explore More</a>
+            </div>
+
+        </div>
+
+        <a href="destinations.html" class="view-all-btn">
+            Explore All Destinations →
+        </a>
+
+    </section>
+
+
+    <!-- Explore by Continent -->
+    <section class="continent-section">
+
+        <div class="section-heading">
+            <p class="section-tag">DISCOVER THE PLANET</p>
+            <h2>Explore the World by Continent</h2>
+            <p>One world, countless places waiting to be explored.</p>
+        </div>
+
+        <div class="continent-container">
+
+            <a href="destinations.html?continent=asia" class="continent-card">
+                <img src="https://images.unsplash.com/photo-1535139262971-c51845709a48?auto=format&fit=crop&w=900&q=80" alt="Mount Fuji and cherry blossoms in Asia">
+                <div class="continent-overlay">
+                    <span class="continent-label">CONTINENT</span>
+                    <h3>Asia</h3>
+                </div>
+            </a>
+
+            <a href="destinations.html?continent=europe" class="continent-card">
+                <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=900&q=80" alt="Historic European city view">
+                <div class="continent-overlay">
+                    <span class="continent-label">CONTINENT</span>
+                    <h3>Europe</h3>
+                </div>
+            </a>
+
+            <a href="destinations.html?continent=africa" class="continent-card">
+                <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=80" alt="African savannah landscape">
+                <div class="continent-overlay">
+                    <span class="continent-label">CONTINENT</span>
+                    <h3>Africa</h3>
+                </div>
+            </a>
+
+            <a href="destinations.html?continent=north-america" class="continent-card">
+                <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=900&q=80" alt="Golden Gate Bridge in North America">
+                <div class="continent-overlay">
+                    <span class="continent-label">CONTINENT</span>
+                    <h3>North America</h3>
+                </div>
+            </a>
+
+            <a href="destinations.html?continent=south-america" class="continent-card">
+                <img src="https://images.unsplash.com/photo-1587595431973-160d0d94add1?auto=format&fit=crop&w=900&q=80" alt="Machu Picchu in South America">
+                <div class="continent-overlay">
+                    <span class="continent-label">CONTINENT</span>
+                    <h3>South America</h3>
+                </div>
+            </a>
+
+            <a href="destinations.html?continent=oceania" class="continent-card">
+                <img src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?auto=format&fit=crop&w=900&q=80" alt="Sydney Opera House in Oceania">
+                <div class="continent-overlay">
+                    <span class="continent-label">CONTINENT</span>
+                    <h3>Oceania</h3>
+                </div>
+            </a>
+
+        </div>
+
+        <a href="destinations.html" class="view-all-btn">
+            Discover All Countries →
+        </a>
+
+    </section>
+
+
+    <!-- Smart Travel Planner -->
+    <section id="planner" class="planner-section">
+
+        <div class="planner-content">
+
+            <p class="section-tag">PLAN SMARTER, TRAVEL BETTER</p>
+
+            <h2>Your Perfect Trip, Planned Your Way.</h2>
+
+            <p>
+                Make travel planning easier. Explore trip ideas,
+                compare destinations, manage your budget and
+                organize your dream vacation in one place.
+            </p>
+
+            <ul>
+                <li>✦ Discover destinations that match your interests</li>
+                <li>✦ Explore travel budgets and package ideas</li>
+                <li>✦ Organize your travel plans and itinerary</li>
+            </ul>
+
+            <a href="packages.html" class="primary-btn">
+                Explore Travel Packages
+            </a>
+
+        </div>
+
+        <div class="planner-image">
+            <img
+                src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1000&q=80"
+                alt="Travel planning"
+            >
+        </div>
+
+    </section>
+
+
+    <!-- Featured Packages -->
+    <section class="package-section">
+
+        <div class="section-heading">
+            <p class="section-tag">TRAVEL WITHOUT LIMITS</p>
+            <h2>Popular Travel Packages</h2>
+            <p>Find inspiration for your next memorable holiday.</p>
+        </div>
+
+        <div class="package-preview-container">
+
+            <div class="package-preview-card">
+                <img
+                    src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a"
+                    alt="Paris travel"
+                >
+                <h3>Paris Getaway</h3>
+                <p>5 Days / 4 Nights</p>
+                <a href="packages.html">View Package →</a>
+            </div>
+
+            <div class="package-preview-card">
+                <img
+                    src="https://images.unsplash.com/photo-1537996194471-e657df975ab4"
+                    alt="Bali travel"
+                >
+                <h3>Bali Escape</h3>
+                <p>4 Days / 3 Nights</p>
+                <a href="packages.html">View Package →</a>
+            </div>
+
+            <div class="package-preview-card">
+                <img
+                    src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf"
+                    alt="Japan travel"
+                >
+                <h3>Japan Discovery</h3>
+                <p>6 Days / 5 Nights</p>
+                <a href="packages.html">View Package →</a>
+            </div>
+
+        </div>
+
+        <a href="packages.html" class="view-all-btn">
+            View All Packages →
+        </a>
+
+    </section>
+
+
+<!-- Tour Guides -->
+    <section id="guides" class="guides-section">
+
+        <div class="section-heading">
+            <p class="section-tag">TRAVEL WITH CONFIDENCE</p>
+            <h2>Discover Local Tour Guides</h2>
+            <p>    
+                Make your journey more meaningful with local
+                knowledge, destination insights and cultural experiences.
+            </p>
+        </div>
+
+        <div class="guide-highlight">
+            <span>🧭</span>
+            <h3>Explore Like a Local</h3>
+            <p>
+                Learn about local attractions, traditions and
+                hidden gems while discovering new destinations.
+            </p>
+            <a href="tour-guides.html" class="guide-explore-btn">
+    Explore Guides →
+</a>
+        </div>
+
+    </section>
+
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="why-section">
+
+        <div class="section-heading">
+            <p class="section-tag">THE WANDERWAY EXPERIENCE</p>
+            <h2>Why Choose WanderWay?</h2>
+        </div>
+
+        <div class="features">
+
+            <div class="feature-card">
+                <span>✈️</span>
+                <h3>Easy Travel Discovery</h3>
+                <p>Find inspiring destinations and travel ideas easily.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🌍</span>
+                <h3>Worldwide Destinations</h3>
+                <p>Discover amazing places across different continents.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>💜</span>
+                <h3>Smarter Trip Planning</h3>
+                <p>Explore packages and organize your travel plans.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Visitor Feedback -->
+<section class="reviews-section">
+
+    <div class="section-heading">
+        <p class="section-tag">VISITOR FEEDBACK</p>
+        <h2>Notes from Travellers</h2>
+        <p>Read feedback shared by the WanderWay community and add your own.</p>
+    </div>
+
+    <div class="user-reviews">
+        <div id="userReviewContainer"></div>
+    </div>
+
+    <div class="feedback-section">
+
+        <div class="feedback-heading">
+            <p class="section-tag">SHARE YOUR THOUGHTS</p>
+            <h2>Tell Us About WanderWay</h2>
+            <p>Your feedback helps us improve the travel discovery experience.</p>
+        </div>
+
+        <form id="feedbackForm">
+            <input type="text" id="feedbackName" placeholder="Your Name" required>
+            <select id="feedbackRating" required>
+                <option value="">Select Your Rating</option>
+                <option value="5">5 - Excellent</option>
+                <option value="4">4 - Very Good</option>
+                <option value="3">3 - Good</option>
+                <option value="2">2 - Fair</option>
+                <option value="1">1 - Needs Improvement</option>
+            </select>
+            <textarea id="feedbackMessage" placeholder="Write your feedback here..." rows="5" required></textarea>
+            <button type="submit">Submit Feedback</button>
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- Contact and Footer -->
+    <footer id="contact" class="main-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-about">
+                <h2 class="logo" aria-label="WanderWay home">Wander<span>Way</span></h2>
+                <p>
+                    Explore the World, Create Beautiful Memories.
+                    Your next adventure starts here.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="packages.html">Packages</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>Email: wanderway@gmail.com</p>
+                <p>Phone: +91 98765 43210</p>
+                <p>Location: Sivakasi, Tamil Nadu</p>
+            </div>
+
+<div class="footer-social">
+    <h3>Follow Us</h3>
+
+    <div class="social-links">
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+        <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+        <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+        <a href="https://www.pinterest.com/" target="_blank">Pinterest</a>
+    </div>
+</div>
+
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 WanderWay. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

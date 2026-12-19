@@ -1,0 +1,268 @@
+/* Minimal additions for backend-connected features. Existing styles are untouched. */
+
+.ww-message {
+    font-size: 14px;
+    margin: 10px 0;
+    min-height: 20px;
+    line-height: 1.5;
+}
+
+.ww-notice {
+    background: #f0e7ff;
+    color: #5b3286;
+    border-left: 4px solid #8956c5;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin: 14px 0;
+}
+
+.ww-wish-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5effb;
+    color: #54258a;
+    border: 1px solid #caa9e8;
+    padding: 10px 18px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 0;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-content p {
+    margin-bottom: 4px;
+}
+
+.card-content .ww-wish-btn {
+    align-self: flex-start;
+    margin-top: 4px;
+}
+
+.ww-wish-btn:hover {
+    background: #32105f;
+}
+
+.ww-wish-btn.is-saved {
+    background: #efe2fa;
+    color: #4a1d74;
+    border-color: #8d58c2;
+}
+
+.ww-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin-top: 18px;
+}
+
+.ww-secondary-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #54258a, #9855ca);
+    color: #ffffff;
+    border: none;
+    padding: 13px 24px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.ww-secondary-btn:hover {
+    background: #32105f;
+    transform: translateY(-2px);
+}
+
+.ww-secondary-btn.outline {
+    background: #ffffff;
+    color: #54258a;
+    border: 1px solid #8956c5;
+}
+
+.ww-secondary-btn.outline:hover {
+    background: #f0e7ff;
+}
+
+.ww-enquire-btn {
+    background: linear-gradient(135deg, #54258a, #8956c5);
+    color: #ffffff;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.ww-enquire-btn:hover {
+    background: #32105f;
+}
+
+.ww-inline-form {
+    margin-top: 14px;
+    padding: 14px;
+    background: #faf8ff;
+    border: 1px solid #e4d4f7;
+    border-radius: 10px;
+}
+
+.ww-inline-form input,
+.ww-inline-form textarea,
+.ww-form input,
+.ww-form textarea,
+.ww-form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    margin: 6px 0;
+    border: 1px solid #d8c6e9;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #30234a;
+}
+
+.ww-inline-form input:focus,
+.ww-inline-form textarea:focus,
+.ww-form input:focus,
+.ww-form textarea:focus,
+.ww-form select:focus {
+    outline: none;
+    border-color: #8956c5;
+    box-shadow: 0 0 0 3px #f0e7ff;
+}
+
+.ww-inline-form label,
+.ww-form label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #514365;
+}
+
+.ww-page {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(65, 30, 100, 0.08);
+}
+
+.ww-page h1 {
+    color: #481078;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.ww-page h2 {
+    color: #35105f;
+    font-size: 22px;
+    margin: 24px 0 12px;
+}
+
+.ww-page > p {
+    color: #766b83;
+}
+
+.ww-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.ww-list-card {
+    background: #faf8ff;
+    border: 1px solid #e4d4f7;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.ww-list-card h3 {
+    color: #32105f;
+    margin-bottom: 8px;
+}
+
+.ww-list-card p {
+    color: #6d6678;
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+.ww-list-card .ww-actions {
+    gap: 8px;
+}
+
+.ww-empty {
+    color: #766b83;
+    background: #faf8ff;
+    border-radius: 10px;
+    padding: 18px;
+}
+
+.ww-top-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.ww-top-links a {
+    color: #54258a;
+    font-weight: 600;
+}
+
+.contact-page textarea {
+    width: 90%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: inherit;
+    resize: vertical;
+}
+
+.contact-page textarea:focus {
+    outline: none;
+    border: 2px solid darkmagenta;
+    box-shadow: 0 0 5px #d8b4fe;
+}
+
+@media (max-width: 600px) {
+    .ww-page {
+        margin: 20px 5%;
+        padding: 20px;
+    }
+
+    .ww-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .ww-wish-btn {
+        margin-left: 0;
+        margin-top: 8px;
+    }
+}
+
+@media print {
+    .ww-actions,
+    .ww-enquire-btn,
+    .ww-message,
+    .ww-top-links {
+        display: none !important;
+    }
+}

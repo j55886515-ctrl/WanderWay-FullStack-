@@ -1,0 +1,582 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f3fa;
+}
+
+.guide-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: white;
+}
+
+.guide-header h2 {
+    color: #762b83;
+    font-size: 28px;
+}
+
+.guide-header nav {
+    display: flex;
+    gap: 28px;
+}
+
+.guide-header nav a {
+    text-decoration: none;
+    color: #423348;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.guide-header nav a:hover {
+    color: #a044aa;
+}
+
+.guide-hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+    linear-gradient(90deg, rgba(25, 10, 35, 0.8), rgba(25, 10, 35, 0.15)),
+    url("https://images.unsplash.com/photo-1531366936337-7c912a4589a7");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-tag {
+    color: #e8b8f1;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.hero-content h1 {
+    font-size: 58px;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero-content p:not(.hero-tag) {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+.explore-btn {
+    display: inline-block;
+    padding: 15px 28px;
+    background: #a044aa;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background: #792b83;
+    transform: translateY(-3px);
+}
+.travel-story {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 90px 8%;
+    background: #f8f3fa;
+}
+
+.story-image {
+    flex: 1;
+    position: relative;
+}
+
+.story-image img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.image-label {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    color: white;
+}
+
+.image-label span {
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.image-label h3 {
+    font-size: 25px;
+    margin-top: 8px;
+}
+
+.story-content {
+    flex: 1;
+}
+
+.story-tag {
+    color: #963c9e;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.story-content h2 {
+    font-size: 42px;
+    color: #38213f;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.story-content > p:not(.story-tag) {
+    color: #716575;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.story-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 25px 0;
+    border-top: 1px solid #d9c9df;
+    border-bottom: 1px solid #d9c9df;
+}
+
+.story-facts span {
+    color: #963c9e;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.story-facts h4 {
+    color: #38213f;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.story-link {
+    display: inline-block;
+    margin-top: 28px;
+    color: #963c9e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.story-link:hover {
+    color: #57205f;
+}
+
+@media (max-width: 768px) {
+    .travel-story {
+        flex-direction: column;
+        padding: 50px 6%;
+        gap: 35px;
+    }
+
+    .story-image img {
+        height: 350px;
+    }
+
+    .story-content h2 {
+        font-size: 32px;
+    }
+}
+.continents-section {
+    padding: 80px 8%;
+    background: #fff;
+}
+
+.continents-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.continents-heading p {
+    color: #963c9e;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.continents-heading h2 {
+    color: #38213f;
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.continents-heading span {
+    color: #716575;
+    font-size: 15px;
+}
+
+.continent-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.continent-card {
+    height: 320px;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    border-radius: 12px;
+    background-size: cover;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.continent-card:hover {
+    transform: translateY(-6px);
+}
+
+.asia-card {
+    background-image: linear-gradient(transparent, rgba(20, 10, 25, 0.8)),
+    url("https://images.unsplash.com/photo-1528181304800-259b08848526");
+}
+
+.europe-card {
+    background-image: linear-gradient(transparent, rgba(20, 10, 25, 0.8)),
+    url("https://images.unsplash.com/photo-1516483638261-f4dbaf036963");
+}
+
+.africa-card {
+    background-image: linear-gradient(transparent, rgba(20, 10, 25, 0.8)),
+    url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5");
+}
+
+.america-card {
+    background-image: linear-gradient(transparent, rgba(20, 10, 25, 0.8)),
+    url("https://images.unsplash.com/photo-1485738422979-f5c462d49f74");
+}
+
+.continent-info {
+    color: white;
+    padding: 30px;
+}
+
+.continent-info span {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.continent-info h3 {
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.continent-info p {
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .continent-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .continents-heading h2 {
+        font-size: 30px;
+    }
+}
+.culture-section {
+    padding: 85px 8%;
+    background: #f8f3fa;
+}
+
+.culture-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.culture-heading p {
+    color: #963c9e;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.culture-heading h2 {
+    color: #38213f;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.culture-heading span {
+    color: #716575;
+    font-size: 15px;
+}
+
+.culture-gallery {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    grid-template-rows: 260px 260px;
+    gap: 20px;
+}
+
+.culture-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.culture-food {
+    grid-row: span 2;
+}
+
+.culture-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.culture-item:hover img {
+    transform: scale(1.08);
+}
+
+.culture-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, rgba(20, 10, 25, 0.8));
+}
+
+.culture-caption {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    color: white;
+    z-index: 1;
+}
+
+.culture-caption span {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.culture-caption h3 {
+    font-size: 23px;
+    margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+    .culture-gallery {
+        grid-template-columns: 1fr;
+        grid-template-rows: 300px 230px 230px;
+    }
+
+    .culture-food {
+        grid-row: span 1;
+    }
+
+    .culture-heading h2 {
+        font-size: 29px;
+    }
+}
+.continent-card {
+    cursor: pointer;
+}
+
+.continent-card .continent-info > span:last-child {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 9px 16px;
+    border: 1px solid white;
+    border-radius: 20px;
+    font-size: 11px;
+    transition: 0.3s;
+}
+
+.continent-card:hover .continent-info > span:last-child {
+    background: white;
+    color: #762b83;
+}
+
+.continent-details {
+    position: relative;
+    margin-top: 35px;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(65, 30, 75, 0.12);
+}
+
+.continent-details[hidden] {
+    display: none;
+}
+
+.details-tag {
+    color: #963c9e;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.continent-details h2 {
+    color: #38213f;
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+#continentDescription {
+    color: #716575;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.country-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.country-item {
+    padding: 17px 12px;
+    text-align: center;
+    color: #57205f;
+    background: #f8f0fa;
+    border: 1px solid #ead8ef;
+    border-radius: 9px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.country-item:hover {
+    background: #963c9e;
+    color: white;
+    transform: translateY(-4px);
+}
+
+.close-continent {
+    position: absolute;
+    top: 20px;
+    right: 22px;
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background: #f1e5f4;
+    color: #762b83;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.close-continent:hover {
+    background: #762b83;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .country-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .continent-details {
+        padding: 30px 18px;
+    }
+}
+.travel-smart {
+    padding: 85px 8%;
+    background: #fff;
+}
+
+.smart-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.smart-heading > p {
+    color: #963c9e;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.smart-heading h2 {
+    color: #38213f;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.smart-heading span {
+    color: #716575;
+    font-size: 15px;
+}
+
+.smart-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.smart-item {
+    padding: 30px 25px;
+    background: #f8f3fa;
+    border-radius: 12px;
+    border-bottom: 3px solid #d8b4df;
+    transition: 0.3s;
+}
+
+.smart-item:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(80, 35, 90, 0.12);
+    border-bottom-color: #963c9e;
+}
+
+.smart-icon {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.smart-item h3 {
+    color: #57205f;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.smart-item p {
+    color: #716575;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+    .smart-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .smart-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .smart-heading h2 {
+        font-size: 29px;
+    }
+}

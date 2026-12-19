@@ -1,0 +1,515 @@
+/* Shared, minimal interface layer for WanderWay.
+   The original page styles remain in place; this file only evens out spacing,
+   navigation and mobile behaviour across the existing pages. */
+
+:root {
+    --ww-purple: #5b2a86;
+    --ww-purple-deep: #3b145f;
+    --ww-purple-soft: #f1e7fb;
+    --ww-ink: #30234a;
+    --ww-muted: #6d6479;
+    --ww-line: #e5d8f1;
+    --ww-radius: 14px;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* Original auth-style pages centred a single card with flex; the shared
+   header/footer are now flex siblings, so stack them instead. */
+body.ww-auth-layout {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    min-height: 100vh;
+}
+
+body.ww-auth-layout > .ww-site-header {
+    align-self: stretch;
+    width: 100%;
+}
+
+body.ww-auth-layout > .login-container,
+body.ww-auth-layout > .signup-container,
+body.ww-auth-layout > .profile-container {
+    margin: auto;
+    box-sizing: border-box;
+    max-width: calc(100% - 32px);
+}
+
+body.ww-auth-layout > .ww-simple-footer {
+    align-self: stretch;
+    width: 100%;
+    margin-top: auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid rgba(139, 69, 198, 0.35);
+    outline-offset: 2px;
+}
+
+/* ---------- ONE CONSISTENT HEADER ---------- */
+
+.ww-site-header {
+    box-sizing: border-box;
+    position: sticky;
+    top: 0;
+    z-index: 2000;
+    min-height: 72px;
+    padding: 12px 5%;
+    background: rgba(255, 255, 255, 0.97);
+    border-bottom: 1px solid var(--ww-line);
+    box-shadow: 0 4px 20px rgba(65, 25, 100, 0.06);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.ww-brand,
+.ww-footer-brand,
+.logo {
+    font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.6px;
+    text-decoration: none !important;
+    line-height: 1;
+}
+
+.ww-brand {
+    color: #4a1d74;
+    font-size: 28px;
+    white-space: nowrap;
+}
+
+.ww-brand span,
+.ww-footer-brand span,
+.logo span {
+    color: #b06ae6;
+}
+
+.ww-footer-brand {
+    display: inline-block;
+    color: #4a1d74;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.logo {
+    color: #4a1d74;
+}
+
+.ww-nav-wrap {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.ww-nav {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.ww-nav > a,
+.ww-nav summary,
+.ww-nav button {
+    color: #4d3d60;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 9px 11px;
+    border-radius: 8px;
+    background: transparent;
+    border: 0;
+    font-family: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.ww-nav > a:hover,
+.ww-nav summary:hover,
+.ww-nav button:hover {
+    color: var(--ww-purple);
+    background: var(--ww-purple-soft);
+}
+
+.ww-nav > a.active,
+.ww-nav summary.active {
+    color: var(--ww-purple);
+    background: var(--ww-purple-soft);
+}
+
+.ww-nav details {
+    position: relative;
+}
+
+.ww-nav summary {
+    list-style: none;
+}
+
+.ww-nav summary::-webkit-details-marker {
+    display: none;
+}
+
+.ww-nav details[open] summary {
+    color: var(--ww-purple);
+    background: var(--ww-purple-soft);
+}
+
+.ww-dropdown {
+    position: absolute;
+    top: 42px;
+    left: 0;
+    min-width: 220px;
+    padding: 10px;
+    background: #fff;
+    border: 1px solid var(--ww-line);
+    border-radius: 12px;
+    box-shadow: 0 18px 40px rgba(52, 20, 90, 0.12);
+    display: grid;
+    gap: 2px;
+}
+
+.ww-dropdown a {
+    color: #49385c;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 9px 10px;
+    border-radius: 7px;
+}
+
+.ww-dropdown a:hover {
+    background: var(--ww-purple-soft);
+    color: var(--ww-purple);
+}
+
+.ww-auth-nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-left: 12px;
+    border-left: 1px solid var(--ww-line);
+}
+
+.ww-welcome {
+    color: var(--ww-purple);
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.ww-nav-login,
+.ww-nav-signup,
+.ww-nav-logout,
+.ww-nav-profile {
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    padding: 8px 13px !important;
+    border-radius: 8px !important;
+    text-decoration: none !important;
+}
+
+.ww-nav-login {
+    border: 1px solid var(--ww-purple) !important;
+    color: var(--ww-purple) !important;
+}
+
+.ww-nav-signup,
+.ww-nav-logout {
+    background: var(--ww-purple) !important;
+    color: #fff !important;
+}
+
+.ww-nav-profile {
+    color: var(--ww-purple) !important;
+}
+
+.ww-nav-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--ww-line);
+    border-radius: 10px;
+    background: #fff;
+    color: var(--ww-purple);
+    font-size: 21px;
+    line-height: 1;
+}
+
+.ww-legacy-header {
+    display: none !important;
+}
+
+/* ---------- PAGE POLISH ---------- */
+
+section {
+    padding-left: max(5%, 20px);
+    padding-right: max(5%, 20px);
+}
+
+.section-heading h2,
+.section-heading h1,
+h1,
+h2,
+h3 {
+    letter-spacing: -0.02em;
+}
+
+.primary-btn,
+.secondary-btn,
+.view-all-btn,
+.details-btn,
+.plan-btn,
+.explore-btn,
+.hero-btn,
+.guide-button,
+.guide-explore-btn {
+    border-radius: 10px !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.primary-btn:hover,
+.secondary-btn:hover,
+.view-all-btn:hover,
+.details-btn:hover,
+.plan-btn:hover,
+.explore-btn:hover,
+.hero-btn:hover,
+.guide-button:hover,
+.guide-explore-btn:hover {
+    transform: translateY(-2px);
+}
+
+.hero-section {
+    background-position: center center !important;
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.hero-tag {
+    display: inline-block;
+    padding: 6px 12px;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 999px;
+}
+
+/* Keep card families visually related without forcing one layout everywhere. */
+.destination-card,
+.category-card,
+.continent-card,
+.package-preview-card,
+.package-card,
+.feature-card,
+.review-card,
+.attraction-card,
+.route-card,
+.tool-card,
+.ww-list-card {
+    border-radius: var(--ww-radius) !important;
+    overflow: hidden;
+}
+
+.ww-simple-footer {
+    box-sizing: border-box;
+    margin-top: 50px;
+    padding: 32px 5%;
+    background: #f6f0fb;
+    border-top: 1px solid var(--ww-line);
+    color: var(--ww-muted);
+    text-align: center;
+    font-size: 13px;
+}
+
+.ww-simple-footer a {
+    color: var(--ww-purple);
+    font-weight: 600;
+    margin: 0 8px;
+}
+
+/* Remove decorative icon glyphs from compact cards for a cleaner look. */
+.category-card > span,
+.continent-card > span:not(.continent-label),
+.feature-card > span {
+    display: none !important;
+}
+
+.category-card h3 {
+    margin-top: 4px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 1100px) {
+    .ww-site-header {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .ww-nav > a,
+    .ww-nav summary,
+    .ww-nav button {
+        padding-left: 8px;
+        padding-right: 8px;
+        font-size: 13px;
+    }
+
+    .ww-welcome {
+        display: none;
+    }
+}
+
+@media (max-width: 860px) {
+    .ww-site-header {
+        min-height: 64px;
+    }
+
+    .ww-nav-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .ww-nav-wrap {
+        align-items: flex-end;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .ww-nav,
+    .ww-auth-nav {
+        display: none;
+        width: min(420px, 90vw);
+        align-items: stretch;
+        flex-direction: column;
+        gap: 2px;
+        padding: 10px;
+        background: #fff;
+        border: 1px solid var(--ww-line);
+        border-radius: 12px;
+        box-shadow: 0 18px 40px rgba(52, 20, 90, 0.14);
+    }
+
+    .ww-site-header.is-open .ww-nav,
+    .ww-site-header.is-open .ww-auth-nav {
+        display: flex;
+    }
+
+    .ww-auth-nav {
+        border-left: 0;
+        padding-left: 10px;
+    }
+
+    .ww-nav > a,
+    .ww-nav summary,
+    .ww-nav button {
+        text-align: left;
+        padding: 11px 12px !important;
+    }
+
+    .ww-dropdown {
+        position: static;
+        min-width: 0;
+        width: 100%;
+        box-shadow: none;
+        margin: 4px 0;
+    }
+
+    .ww-welcome {
+        display: block;
+        padding: 8px 12px;
+    }
+
+    section {
+        padding-top: 56px;
+        padding-bottom: 56px;
+    }
+}
+
+@media (max-width: 560px) {
+    .ww-brand {
+        font-size: 21px;
+    }
+
+    .hero-section {
+        min-height: 540px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(34px, 10vw, 44px);
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons a {
+        text-align: center;
+    }
+
+    .search-box,
+    .filter-container,
+    .flight-search-form,
+    .stay-search-form {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+    }
+
+    .search-box button,
+    .filter-container button,
+    .flight-search-form button,
+    .stay-search-form button {
+        width: 100%;
+    }
+
+    .attraction-container,
+    .season-container {
+        flex-direction: column !important;
+    }
+
+    .attraction-card,
+    .season-container div {
+        width: 100% !important;
+    }
+
+    .paris-hero img {
+        height: 240px;
+    }
+
+    .destination-container,
+    .destinations,
+    .package-preview-container,
+    .packages,
+    .category-container,
+    .continent-container,
+    .feature-container,
+    .features,
+    .review-container,
+    .route-container,
+    .tool-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+@media print {
+    .ww-site-header,
+    .ww-nav-toggle,
+    .ww-simple-footer {
+        display: none !important;
+    }
+}

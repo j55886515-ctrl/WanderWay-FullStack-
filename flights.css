@@ -1,0 +1,602 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f3fb;
+    color: #30213c;
+}
+
+.flights-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: white;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.flights-header h1 {
+    color: darkmagenta;
+    font-size: 28px;
+}
+
+.flights-header nav {
+    display: flex;
+    gap: 28px;
+}
+
+.flights-header nav a {
+    text-decoration: none;
+    color: #493451;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.flights-header nav a:hover {
+    color: darkmagenta;
+}
+
+.flight-hero {
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #6a1b79, #a64ca6);
+    color: white;
+}
+
+.flight-hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.flight-hero p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .flights-header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .flights-header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .flight-hero h2 {
+        font-size: 30px;
+    }
+}
+
+.flight-search-section {
+    max-width: 1100px;
+    margin: -45px auto 60px;
+    position: relative;
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(70, 30, 80, 0.12);
+}
+
+.flight-search-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.flight-search-heading p {
+    color: #a044a8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.flight-search-heading h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #492653;
+}
+
+.flight-search-heading span {
+    color: #777;
+    font-size: 14px;
+}
+
+.flight-search-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.flight-input {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.flight-input label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #493451;
+}
+
+.flight-input input,
+.flight-input select {
+    padding: 14px;
+    border: 1px solid #ddd0e5;
+    border-radius: 9px;
+    font-size: 14px;
+    outline: none;
+    background: #fff;
+}
+
+.flight-input input:focus,
+.flight-input select:focus {
+    border-color: #963c9e;
+}
+
+.flight-search-form button {
+    grid-column: span 2;
+    padding: 15px;
+    background: linear-gradient(135deg, #762783, #a64ca6);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.flight-search-form button:hover {
+    opacity: 0.9;
+}
+
+@media (max-width: 600px) {
+    .flight-search-section {
+        margin: -25px 15px 40px;
+        padding: 25px 18px;
+    }
+
+    .flight-search-form {
+        grid-template-columns: 1fr;
+    }
+
+    .flight-search-form button {
+        grid-column: span 1;
+    }
+}
+
+.popular-routes {
+    padding: 50px 7%;
+    text-align: center;
+}
+
+.routes-heading {
+    margin-bottom: 35px;
+}
+
+.routes-heading p {
+    color: #a044a8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.routes-heading h2 {
+    font-size: 32px;
+    color: #492653;
+    margin-bottom: 12px;
+}
+
+.routes-heading span {
+    color: #777;
+    font-size: 15px;
+}
+
+.routes-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.route-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(70, 30, 80, 0.09);
+    transition: 0.3s ease;
+}
+
+.route-card:hover {
+    transform: translateY(-7px);
+}
+
+.route-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.route-info {
+    padding: 20px;
+}
+
+.route-info h3 {
+    color: #492653;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.route-info p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.route-info span {
+    display: inline-block;
+    background: #f3e5f5;
+    color: #852d91;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+@media (max-width: 900px) {
+    .routes-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .routes-container {
+        grid-template-columns: 1fr;
+    }
+
+    .routes-heading h2 {
+        font-size: 26px;
+    }
+}
+
+.flight-tips {
+    padding: 60px 7%;
+    background: #f0e6f4;
+    text-align: center;
+}
+
+.tips-heading {
+    margin-bottom: 35px;
+}
+
+.tips-heading p {
+    color: #a044a8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.tips-heading h2 {
+    color: #492653;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.tips-heading span {
+    color: #777;
+    font-size: 15px;
+}
+
+.tips-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.tip-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(70, 30, 80, 0.07);
+    transition: 0.3s ease;
+}
+
+.tip-card:hover {
+    transform: translateY(-6px);
+}
+
+.tip-icon {
+    font-size: 35px;
+    margin-bottom: 18px;
+}
+
+.tip-card h3 {
+    color: #492653;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.tip-card p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+    .tips-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .tips-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.airlines-section {
+    padding: 60px 7%;
+    text-align: center;
+    background: white;
+}
+
+.airlines-heading {
+    margin-bottom: 35px;
+}
+
+.airlines-heading p {
+    color: #a044a8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.airlines-heading h2 {
+    color: #492653;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.airlines-heading span {
+    color: #777;
+    font-size: 15px;
+}
+
+.airlines-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.airline-card {
+    background: #faf5fc;
+    padding: 28px 15px;
+    border-radius: 14px;
+    border: 1px solid #eee0f2;
+    transition: 0.3s ease;
+}
+
+.airline-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(70, 30, 80, 0.1);
+}
+
+.airline-logo {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.airline-card h3 {
+    color: #492653;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.airline-card p {
+    color: #777;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+    .airlines-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .airlines-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.flight-faq {
+    padding: 60px 10%;
+    background: #f8f3fb;
+}
+
+.faq-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.faq-heading p {
+    color: #a044a8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.faq-heading h2 {
+    color: #492653;
+    font-size: 30px;
+}
+
+.faq-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq-container details {
+    background: white;
+    margin-bottom: 15px;
+    padding: 20px 24px;
+    border-radius: 10px;
+    border: 1px solid #eadced;
+    cursor: pointer;
+}
+
+.faq-container summary {
+    color: #492653;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.faq-container details p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+.faq-container details[open] {
+    border-color: #a044a8;
+    box-shadow: 0 4px 15px rgba(70, 30, 80, 0.08);
+}
+
+@media (max-width: 600px) {
+    .flight-faq {
+        padding: 45px 18px;
+    }
+
+    .faq-heading h2 {
+        font-size: 24px;
+    }
+}
+.route-duration {
+    color: #492653;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 14px;
+}
+
+.route-type {
+    display: inline-block;
+    background: #f2e4f5;
+    color: #84358c;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-top: 10px;
+}
+#flightResults {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.flight-results-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.flight-results-heading h2 {
+    color: #492653;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.flight-results-heading p {
+    color: #76657d;
+    margin-bottom: 10px;
+}
+
+.demo-notice {
+    color: #84358c !important;
+    font-size: 13px;
+}
+
+.flight-results-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.flight-result-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(70, 30, 80, 0.12);
+    border-top: 4px solid #963c9e;
+}
+
+.flight-result-card h3 {
+    color: #492653;
+    margin-bottom: 22px;
+}
+
+.flight-times {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.flight-times h4 {
+    color: #492653;
+    font-size: 19px;
+}
+
+.flight-times p {
+    color: #777;
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+.flight-times span {
+    color: #963c9e;
+    font-size: 22px;
+}
+
+.flight-duration {
+    color: #777;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+.flight-result-card .flight-price {
+    color: #84358c;
+    font-size: 23px;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+@media(max-width: 850px) {
+    .flight-results-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 550px) {
+    .flight-results-grid {
+        grid-template-columns: 1fr;
+    }
+}

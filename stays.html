@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="assets/js/site-ui.js" defer></script>
+    <title>WanderWay - Stays</title>
+    <link rel="stylesheet" href="stays.css">
+    <link rel="stylesheet" href="assets/css/integration.css">
+    <link rel="stylesheet" href="assets/css/site-ui.css">
+</head>
+<body>
+
+    <header class="stays-header">
+        <h1 class="logo" aria-label="WanderWay home">Wander<span>Way</span></h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="stays-hero">
+            <h2>Find Your Perfect Stay</h2>
+            <p>Discover comfortable places to stay wherever your journey takes you.</p>
+        </section>
+
+<section class="stay-search-section">
+
+    <div class="stay-search-heading">
+        <p>PLAN YOUR PERFECT STAY</p>
+        <h2>Search Accommodation</h2>
+        <span>Find a comfortable place for your next adventure.</span>
+    </div>
+
+    <form class="stay-search-form" id="staySearchForm">
+
+        <div class="stay-input">
+            <label>Destination</label>
+            <input type="text" id="stayDestination" placeholder="Where do you want to stay?">
+        </div>
+
+        <div class="stay-input">
+            <label>Check-in</label>
+            <input type="date" id="stayCheckIn">
+        </div>
+
+        <div class="stay-input">
+            <label>Check-out</label>
+            <input type="date" id="stayCheckOut">
+        </div>
+
+        <div class="stay-input">
+            <label>Guests</label>
+            <select id="stayGuests">
+                <option>1 Guest</option>
+                <option>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4 Guests</option>
+                <option>5+ Guests</option>
+            </select>
+        </div>
+
+        <div class="stay-input">
+            <label>Rooms</label>
+            <select id="stayRooms">
+                <option>1 Room</option>
+                <option>2 Rooms</option>
+                <option>3 Rooms</option>
+                <option>4 Rooms</option>
+            </select>
+        </div>
+
+        <button type="submit">Search Stays</button>
+
+    </form>
+<div id="stayResults"></div>
+<p id="stayMessage" class="ww-message"></p>
+</section>
+
+<section class="accommodation-section">
+
+    <div class="accommodation-heading">
+        <p>EXPLORE YOUR OPTIONS</p>
+        <h2>Find Your Perfect Stay</h2>
+        <span>Choose the stay that matches your travel style.</span>
+    </div>
+
+    <div class="accommodation-grid">
+
+        <div class="accommodation-card">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=700" alt="Luxury Hotel">
+            <div class="accommodation-overlay">
+                <h3>Hotels</h3>
+                <p>Comfort and luxury for every journey</p>
+            </div>
+        </div>
+
+        <div class="accommodation-card">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=700" alt="Beach Resort">
+            <div class="accommodation-overlay">
+                <h3>Resorts</h3>
+                <p>Relax and enjoy beautiful surroundings</p>
+            </div>
+        </div>
+
+        <div class="accommodation-card">
+            <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=700" alt="Private Villa">
+            <div class="accommodation-overlay">
+                <h3>Villas</h3>
+                <p>Private spaces for special moments</p>
+            </div>
+        </div>
+
+        <div class="accommodation-card">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700" alt="Cozy Homestay">
+            <div class="accommodation-overlay">
+                <h3>Homestays</h3>
+                <p>Experience local living and culture</p>
+            </div>
+        </div>
+
+        <div class="accommodation-card">
+            <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=700" alt="Hostel">
+            <div class="accommodation-overlay">
+                <h3>Hostels</h3>
+                <p>Affordable stays for every explorer</p>
+            </div>
+        </div>
+
+        <div class="accommodation-card">
+            <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=700" alt="Mountain Cabin">
+            <div class="accommodation-overlay">
+                <h3>Cabins</h3>
+                <p>Peaceful escapes close to nature</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<section class="featured-stays">
+    <div class="featured-heading">
+        <p>HANDPICKED FOR YOU</p>
+        <h2>Popular Places to Stay</h2>
+        <span>Explore beautiful stays in popular destinations.</span>
+    </div>
+
+    <div class="featured-grid">
+
+        <div class="featured-card">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=700" alt="Maldives Resort">
+            <div class="featured-info">
+                <h3>Maldives</h3>
+                <p>Luxury Beach Resort</p>
+                <span>Beachfront Escape</span>
+            </div>
+        </div>
+
+        <div class="featured-card">
+            <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=700" alt="Paris Hotel">
+            <div class="featured-info">
+                <h3>Paris, France</h3>
+                <p>Elegant City Hotel</p>
+                <span>City Experience</span>
+            </div>
+        </div>
+
+        <div class="featured-card">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=700" alt="Bali Villa">
+            <div class="featured-info">
+                <h3>Bali, Indonesia</h3>
+                <p>Private Tropical Villa</p>
+                <span>Nature Retreat</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="amenities-section">
+    <div class="amenities-heading">
+        <p>COMFORT MATTERS</p>
+        <h2>Popular Stay Amenities</h2>
+        <span>Enjoy a comfortable experience during your stay.</span>
+    </div>
+
+    <div class="amenities-grid">
+        <div class="amenity-card">
+            <div class="amenity-icon">📶</div>
+            <h3>Free Wi-Fi</h3>
+            <p>Stay connected wherever you go.</p>
+        </div>
+
+        <div class="amenity-card">
+            <div class="amenity-icon">🏊</div>
+            <h3>Swimming Pool</h3>
+            <p>Relax and enjoy refreshing moments.</p>
+        </div>
+
+        <div class="amenity-card">
+            <div class="amenity-icon">🍽️</div>
+            <h3>Restaurant</h3>
+            <p>Enjoy delicious meals during your stay.</p>
+        </div>
+
+        <div class="amenity-card">
+            <div class="amenity-icon">🚗</div>
+            <h3>Free Parking</h3>
+            <p>Convenient parking for your vehicle.</p>
+        </div>
+
+        <div class="amenity-card">
+            <div class="amenity-icon">🛎️</div>
+            <h3>Room Service</h3>
+            <p>Enjoy added comfort and convenience.</p>
+        </div>
+
+        <div class="amenity-card">
+            <div class="amenity-icon">❄️</div>
+            <h3>Air Conditioning</h3>
+            <p>Stay cool and comfortable.</p>
+        </div>
+    </div>
+</section>
+    </main>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/auth-ui.js"></script>
+<script src="stays.js"></script>
+</body>
+</html>

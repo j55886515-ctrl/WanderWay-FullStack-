@@ -1,0 +1,132 @@
+body {
+    background: linear-gradient(135deg, #d8b4fe, #f3e8ff);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    background-color: white;
+    width: 350px;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px gray;
+}
+
+.login-container h1 {
+    color: darkmagenta;
+    font-size: 32px;
+}
+
+.login-container h2 {
+    color: #663366;
+}
+
+.login-container p {
+    color: gray;
+}
+
+.login-container input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.login-container button {
+    width: 98%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: darkmagenta;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background-color: purple;
+}
+
+.login-container a {
+    color: darkmagenta;
+    text-decoration: none;
+}
+.login-container input:focus {
+    outline: none;
+    border: 2px solid darkmagenta;
+    box-shadow: 0 0 5px #d8b4fe;
+}
+
+.login-container {
+    max-width: 350px;
+    box-sizing: border-box;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-container:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(80, 20, 120, 0.18);
+}
+
+.login-container input {
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.login-container button {
+    transition: 0.3s ease;
+}
+
+.login-container button:hover {
+    transform: translateY(-2px);
+}
+
+#loginMessage {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+@media (max-width: 480px) {
+    .login-container {
+        width: 90%;
+        padding: 25px;
+    }
+}
+
+.password-field {
+    position: relative;
+    width: 90%;
+    margin: 10px auto;
+}
+
+.password-field input {
+    width: 100%;
+    box-sizing: border-box;
+    padding-right: 60px;
+}
+
+.password-field .toggle-password {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: auto;
+    margin: 0;
+    padding: 5px 8px;
+    background: transparent;
+    color: darkmagenta;
+    font-size: 13px;
+}
+
+.password-field .toggle-password:hover {
+    background: transparent;
+    color: purple;
+}

@@ -1,0 +1,256 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f8f5fc;
+    color: #30213f;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #32105d, #7136a5, #9855ca);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+    border-radius: 0 0 35px 35px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 17px;
+    color: #eee2fa;
+    margin-bottom: 25px;
+}
+
+header a {
+    display: inline-block;
+    background: white;
+    color: #54258a;
+    padding: 12px 27px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header a:hover {
+    background: #eadcf8;
+    transform: translateY(-3px);
+}
+
+/* Intro */
+
+.intro {
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+    padding: 55px 20px 35px;
+}
+
+.intro h2 {
+    color: #54258a;
+    font-size: 30px;
+    margin-bottom: 14px;
+}
+
+.intro p {
+    color: #70647d;
+    font-size: 16px;
+}
+
+/* Package Grid */
+
+.packages {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 1250px;
+    margin: 20px auto 65px;
+    padding: 0 25px;
+}
+
+/* Package Card */
+
+.package-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 22px rgba(65, 32, 95, 0.09);
+    border: 1px solid #eee5f6;
+    transition: 0.3s ease;
+}
+
+.package-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 30px rgba(65, 32, 95, 0.16);
+}
+
+.package-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.package-card:hover img {
+    transform: scale(1.04);
+}
+
+.package-content {
+    padding: 23px;
+}
+
+.package-content h2 {
+    color: #54258a;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.package-content p {
+    font-size: 14px;
+    color: #70647d;
+    margin-bottom: 12px;
+}
+
+.package-content .duration {
+    display: inline-block;
+    background: #f0e6fa;
+    color: #7136a5;
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.package-content strong {
+    color: #49305f;
+}
+
+/* Price Text */
+
+.package-content p:last-child {
+    color: #7136a5;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Note Section */
+
+.note {
+    background: linear-gradient(135deg, #eee3fa, #f8f2ff);
+    text-align: center;
+    max-width: 1100px;
+    margin: 30px auto 60px;
+    padding: 40px 25px;
+    border-radius: 22px;
+    border: 1px solid #e4d3f4;
+}
+
+.note h2 {
+    color: #54258a;
+    margin-bottom: 12px;
+    font-size: 27px;
+}
+
+.note p {
+    color: #70647d;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* Footer */
+
+footer {
+    background: #291044;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 30px 30px 0 0;
+}
+
+footer h2 {
+    margin-bottom: 12px;
+    font-size: 28px;
+}
+
+footer p {
+    color: #e4d5f2;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+footer a {
+    display: inline-block;
+    color: #54258a;
+    background: white;
+    padding: 11px 24px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    background: #eadcf8;
+    transform: translateY(-3px);
+}
+
+/* Tablet */
+
+@media (max-width: 950px) {
+    .packages {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    header {
+        padding: 50px 18px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    .intro h2 {
+        font-size: 25px;
+    }
+
+    .packages {
+        grid-template-columns: 1fr;
+        padding: 0 18px;
+        gap: 22px;
+    }
+
+    .package-card img {
+        height: 220px;
+    }
+
+    .package-content {
+        padding: 20px;
+    }
+
+    .note {
+        margin: 25px 18px 45px;
+        padding: 30px 20px;
+    }
+}

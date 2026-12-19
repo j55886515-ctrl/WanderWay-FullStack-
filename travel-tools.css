@@ -1,0 +1,394 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f3fa;
+    color: #38213f;
+}
+
+.tools-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: white;
+}
+
+.tools-header h2 {
+    color: #762b83;
+    font-size: 28px;
+}
+
+.tools-header nav {
+    display: flex;
+    gap: 28px;
+}
+
+.tools-header nav a {
+    text-decoration: none;
+    color: #423348;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.tools-header nav a:hover {
+    color: #a044aa;
+}
+
+.tools-hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(30, 10, 40, 0.82), rgba(30, 10, 40, 0.2)),
+        url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content > p {
+    color: #e8b8f1;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 22px;
+}
+
+.hero-content h1 {
+    font-size: 58px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-content span {
+    display: block;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 15px 28px;
+    background: #a044aa;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.hero-btn:hover {
+    background: #762b83;
+}
+
+.tools-intro {
+    text-align: center;
+    padding: 75px 8% 40px;
+}
+
+.section-tag {
+    color: #963c9e;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.tools-intro h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.tools-intro > p:last-child {
+    color: #716575;
+    line-height: 1.7;
+}
+
+.tool-grid {
+    padding: 35px 8% 85px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+.tool-card {
+    padding: 32px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 6px 25px rgba(70, 30, 80, 0.07);
+    transition: 0.3s;
+}
+
+.tool-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(70, 30, 80, 0.12);
+}
+
+.tool-icon {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.tool-card h3 {
+    color: #57205f;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.tool-card > p {
+    color: #716575;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.tool-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.tool-form label {
+    color: #4b3452;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.tool-form input,
+.tool-form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e0d2e5;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    background: white;
+}
+
+.tool-form input:focus,
+.tool-form select:focus {
+    border-color: #963c9e;
+}
+
+.tool-form button,
+.reset-btn {
+    padding: 14px;
+    background: #873b91;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.tool-form button:hover,
+.reset-btn:hover {
+    background: #57205f;
+}
+
+.tool-result {
+    color: #762b83;
+    font-weight: bold;
+    line-height: 1.7;
+    margin-top: 10px;
+}
+
+.tool-form small {
+    color: #897c8e;
+    font-size: 11px;
+}
+
+.packing-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 25px;
+}
+
+.packing-list label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #59485e;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.packing-list input {
+    accent-color: #873b91;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.packing-progress {
+    margin-top: 25px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 9px;
+    background: #eaddec;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#packingProgress {
+    width: 0%;
+    height: 100%;
+    background: #963c9e;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+#packingCount {
+    color: #716575;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.travel-reminder {
+    margin: 0 8% 80px;
+    padding: 55px;
+    background: #ead8ef;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.travel-reminder p {
+    color: #963c9e;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.travel-reminder h2 {
+    font-size: 30px;
+    max-width: 550px;
+    margin-bottom: 12px;
+}
+
+.travel-reminder span {
+    color: #716575;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.travel-reminder a {
+    display: inline-block;
+    padding: 14px 22px;
+    background: #873b91;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    white-space: nowrap;
+}
+
+.tools-footer {
+    text-align: center;
+    padding: 45px 7%;
+    background: #38213f;
+    color: white;
+}
+
+.tools-footer h2 {
+    color: #e8b8f1;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.tools-footer > p {
+    color: #d8c9dc;
+    font-size: 14px;
+}
+
+.tools-footer div {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.tools-footer a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.tools-footer a:hover {
+    color: #e8b8f1;
+}
+
+.tools-footer .copyright {
+    font-size: 12px;
+    color: #b9a8be;
+    margin-top: 25px;
+}
+
+@media (max-width: 850px) {
+    .tool-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .travel-reminder {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 600px) {
+    .tools-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .tools-header nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .tools-intro h2 {
+        font-size: 28px;
+    }
+
+    .tool-card {
+        padding: 23px;
+    }
+
+    .packing-list {
+        grid-template-columns: 1fr;
+    }
+
+    .travel-reminder {
+        padding: 30px 22px;
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    .travel-reminder h2 {
+        font-size: 24px;
+    }
+}

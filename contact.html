@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="assets/js/site-ui.js" defer></script>
+    <title>WanderWay - Contact Us</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="assets/css/integration.css">
+    <script src="assets/js/api.js" defer></script>
+    <script src="assets/js/auth-ui.js" defer></script>
+    <script src="assets/js/contact.js" defer></script>
+    <link rel="stylesheet" href="assets/css/site-ui.css">
+</head>
+
+<body>
+
+    <div class="login-container contact-page">
+
+        <h1 class="logo" aria-label="WanderWay home">Wander<span>Way</span></h1>
+        <h2>Contact Us</h2>
+        <p>Have a question? Send us a message.</p>
+
+        <form id="contactForm">
+            <input type="text" id="contactName" placeholder="Your Name" required>
+            <input type="email" id="contactEmail" placeholder="Your Email" required>
+            <input type="text" id="contactSubject" placeholder="Subject" required>
+            <textarea id="contactText" placeholder="Your Message" rows="5" required></textarea>
+            <p id="contactMessage" class="ww-message"></p>
+            <button type="submit">Send Message</button>
+        </form>
+
+        <p><a href="index.html">Back to Home</a></p>
+
+    </div>
+
+</body>
+</html>

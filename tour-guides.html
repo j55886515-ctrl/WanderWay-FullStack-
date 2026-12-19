@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="assets/js/site-ui.js" defer></script>
+    <title>WanderWay - Tour Guides</title>
+    <link rel="stylesheet" href="tour-guides.css">
+    <script src="assets/js/api.js" defer></script>    <script src="assets/js/auth-ui.js" defer></script>    <script src="tour-guides.js" defer></script>
+    <script src="assets/js/guide-enquiry.js" defer></script>
+    <link rel="stylesheet" href="assets/css/site-ui.css">
+</head>
+
+<body>
+
+    <header class="guides-header">
+
+        <a href="index.html" class="logo">Wander<span>Way</span></a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+            <a href="smart-planner.html">Smart Planner</a>
+            <a href="tour-guides.html" class="active">Tour Guides</a>
+        </nav>
+
+    </header>
+
+    <section class="guides-hero">
+
+        <p class="hero-tag">TRAVEL WITH LOCAL EXPERTS</p>
+
+        <h1>Meet Your Travel Guides</h1>
+
+        <p>
+            Discover new places with experienced local guides.
+            Make every journey more meaningful and memorable.
+        </p>
+
+        <a href="#guide-list" class="guide-button">
+            Explore Our Guides
+        </a>
+
+    </section>
+
+    <section class="guides-intro">
+
+        <p class="section-tag">YOUR JOURNEY, OUR EXPERTISE</p>
+
+        <h2>Find the Perfect Guide</h2>
+
+        <p>
+            From cultural experiences to exciting adventures,
+            our featured guides help you explore destinations
+            with confidence.
+        </p>
+
+    </section>
+    <div class="guide-filter">
+    <h3>Find Guides Within Your Budget</h3>
+
+    <label for="budgetFilter">Select Your Daily Budget:</label>
+
+    <select id="budgetFilter">
+        <option value="all">All Budgets</option>
+        <option value="2000">Under ₹2,000</option>
+        <option value="3000">Under ₹3,000</option>
+        <option value="4000">Under ₹4,000</option>
+        <option value="5000">Under ₹5,000</option>
+    </select>
+
+    <button type="button" id="clearBudget">Clear Filter</button>
+</div>
+
+
+    <section class="guide-list" id="guide-list">
+
+
+        <div class="guide-card" data-full-day="3500">
+
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" alt="Travel guide profile">
+
+            <div class="guide-info">
+                <span class="guide-location">FRANCE</span>
+                <h3>Alex Martin</h3>
+                <p class="guide-role">Cultural Tour Specialist</p>
+                <p>Languages: English, French</p>
+                <p>Experience: 6 Years</p>
+                <div class="guide-pricing">
+    <p><strong>Full Day:</strong> ₹3,500</p>
+    <p><strong>Half Day:</strong> ₹2,000</p>
+    <p class="price-note">Demo pricing · Per group</p>
+</div>
+                <a href="smart-planner.html">Plan a Trip</a>
+            </div>
+
+        </div>
+
+        <div class="guide-card" data-full-day="3000">
+
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" alt="Travel guide profile">
+
+            <div class="guide-info">
+                <span class="guide-location">JAPAN</span>
+                <h3>Yuki Tanaka</h3>
+                <p class="guide-role">Culture & Heritage Guide</p>
+                <p>Languages: English, Japanese</p>
+                <p>Experience: 5 Years</p>
+
+<div class="guide-pricing">
+    <p><strong>Full Day:</strong> ₹3,000</p>
+    <p><strong>Half Day:</strong> ₹1,800</p>
+    <p class="price-note">Demo pricing · Per group</p>
+</div>
+
+                <a href="smart-planner.html">Plan a Trip</a>
+            </div>
+
+        </div>
+
+<div class="guide-card" data-full-day="2000">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80" alt="Travel guide profile">
+
+            <div class="guide-info">
+                <span class="guide-location">INDIA</span>
+                <h3>Arjun Mehta</h3>
+                <p class="guide-role">Heritage Tour Specialist</p>
+                <p>Languages: English, Hindi</p>
+                <p>Experience: 7 Years</p>
+                <div class="guide-pricing">
+    <p><strong>Full Day:</strong> ₹2,000</p>
+    <p><strong>Half Day:</strong> ₹1,200</p>
+    <p class="price-note">Demo pricing · Per group</p>
+</div>
+                <a href="smart-planner.html">Plan a Trip</a>
+            </div>
+
+        </div>
+
+        <div class="guide-card" data-full-day="2800">
+
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=600&q=80" alt="Travel guide profile">
+
+            <div class="guide-info">
+                <span class="guide-location">SOUTH KOREA</span>
+                <h3>Min Seo</h3>
+                <p class="guide-role">City Exploration Guide</p>
+                <p>Languages: English, Korean</p>
+                <p>Experience: 4 Years</p>
+                <div class="guide-pricing">
+    <p><strong>Full Day:</strong> ₹2,800</p>
+    <p><strong>Half Day:</strong> ₹1,600</p>
+    <p class="price-note">Demo pricing · Per group</p>
+</div>
+                <a href="smart-planner.html">Plan a Trip</a>
+            </div>
+
+        </div>
+
+        <div class="guide-card" data-full-day="4000">
+
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="Travel guide profile">
+
+            <div class="guide-info">
+                <span class="guide-location">ITALY</span>
+                <h3>Marco Rossi</h3>
+                <p class="guide-role">Food & History Guide</p>
+                <p>Languages: English, Italian</p>
+                <p>Experience: 8 Years</p>
+                <div class="guide-pricing">
+    <p><strong>Full Day:</strong> ₹4,000</p>
+    <p><strong>Half Day:</strong> ₹2,500</p>
+    <p class="price-note">Demo pricing · Per group</p>
+</div>
+                <a href="smart-planner.html">Plan a Trip</a>
+            </div>
+
+        </div>
+
+       <div class="guide-card" data-full-day="2200">
+
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80" alt="Travel guide profile">
+
+            <div class="guide-info">
+                <span class="guide-location">THAILAND</span>
+                <h3>Anna Lee</h3>
+                <p class="guide-role">Adventure Tour Guide</p>
+                <p>Languages: English, Thai</p>
+                <p>Experience: 5 Years</p>
+                <div class="guide-pricing">
+    <p><strong>Full Day:</strong> ₹2,200</p>
+    <p><strong>Half Day:</strong> ₹1,300</p>
+    <p class="price-note">Demo pricing · Per group</p>
+</div>
+                <a href="smart-planner.html">Plan a Trip</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="guide-cta">
+
+        <h2>Your Next Adventure Starts Here!</h2>
+
+        <p>Choose a destination and start planning your journey.</p>
+
+        <a href="smart-planner.html">Start Planning</a>
+
+    </section>
+
+    <footer class="guides-footer">
+
+        <h2>Wander<span>Way</span></h2>
+
+        <p>Explore more. Worry less. Travel better.</p>
+
+        <p>© 2026 WanderWay. All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>

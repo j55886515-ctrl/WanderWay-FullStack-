@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="assets/js/site-ui.js" defer></script>
+    <title>WanderWay - Flights</title>
+    <link rel="stylesheet" href="flights.css">
+    <link rel="stylesheet" href="assets/css/integration.css">
+    <link rel="stylesheet" href="assets/css/site-ui.css">
+</head>
+
+<body>
+
+    <header class="flights-header">
+        <h1 class="logo" aria-label="WanderWay home">Wander<span>Way</span></h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="flight-hero">
+            <h2>Find Your Perfect Flight</h2>
+            <p>Explore flight options and plan your next journey with WanderWay.</p>
+        </section>
+
+<section class="flight-search-section">
+
+    <div class="flight-search-heading">
+        <p>START YOUR JOURNEY</p>
+        <h2>Search Your Flights</h2>
+        <span>Find flight options for your next adventure.</span>
+    </div>
+
+<form class="flight-search-form" id="flightSearchForm">
+        <div class="flight-input">
+            <label>From</label>
+<input type="text" placeholder="Departure city" id="fromCity">        </div>
+<div class="flight-input">
+    <label>Trip Type</label>
+    <select id="tripType">
+        <option value="One Way">One Way</option>
+        <option value="Round Trip">Round Trip</option>
+    </select>
+</div>
+        <div class="flight-input">
+            <label>To</label>
+<input type="text" placeholder="Destination city" id="toCity">        </div>
+
+        <div class="flight-input">
+            <label>Departure Date</label>
+<input type="date" id="departureDate">        </div>
+<div class="flight-input" id="returnDateField" hidden>
+    <label>Return Date</label>
+    <input type="date" id="returnDate">
+</div>
+        <div class="flight-input">
+            <label>Passengers</label>
+<select id="passengerCount">                <option>1 Passenger</option>
+                <option>2 Passengers</option>
+                <option>3 Passengers</option>
+                <option>4 Passengers</option>
+            </select>
+        </div>
+
+<button type="submit">Search Flights</button>
+    </form>
+
+</section>
+<div id="flightResults"></div>
+<p id="flightMessage" class="ww-message"></p>
+
+<section class="popular-routes">
+
+    <div class="routes-heading">
+        <p>EXPLORE FLIGHT OPTIONS</p>
+        <h2>Popular Flight Routes</h2>
+        <span>Discover popular journeys from India to the world.</span>
+    </div>
+
+    <div class="routes-container">
+
+        <div class="route-card">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=600" alt="New York">
+            <div class="route-info">
+                <h3>Chennai → New York</h3>
+                <p>Explore the city that never sleeps.</p>
+                <span>International Route</span>
+                <p class="route-duration">Approx. 21–23 Hours</p>
+<p class="route-type">One Way / Round Trip</p>
+            </div>
+        </div>
+
+        <div class="route-card">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600" alt="Dubai">
+            <div class="route-info">
+                <h3>Chennai → Dubai</h3>
+                <p>Discover luxury and modern attractions.</p>
+                <span>International Route</span>
+                <p class="route-duration">Approx. 4–5 Hours</p>
+<p class="route-type">One Way / Round Trip</p>
+            </div>
+        </div>
+
+        <div class="route-card">
+            <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600" alt="Tokyo">
+            <div class="route-info">
+                <h3>Chennai → Tokyo</h3>
+                <p>Experience Japanese culture and technology.</p>
+                <span>International Route</span>
+                <p class="route-duration">Approx. 8–10 Hours</p>
+<p class="route-type">One Way / Round Trip</p>
+            </div>
+        </div>
+
+        <div class="route-card">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=600" alt="London">
+            <div class="route-info">
+                <h3>Chennai → London</h3>
+                <p>Explore history, culture and architecture.</p>
+                <span>International Route</span>
+                <p class="route-duration">Approx. 11–13 Hours</p>
+<p class="route-type">One Way / Round Trip</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="flight-tips">
+
+    <div class="tips-heading">
+        <p>TRAVEL SMARTER</p>
+        <h2>Before You Fly</h2>
+        <span>Everything you should know before your journey.</span>
+    </div>
+
+    <div class="tips-container">
+
+        <div class="tip-card">
+            <div class="tip-icon">🧳</div>
+            <h3>Baggage Information</h3>
+            <p>Understand cabin baggage and checked baggage allowances before travelling.</p>
+        </div>
+
+        <div class="tip-card">
+            <div class="tip-icon">🛂</div>
+            <h3>Airport Check-in</h3>
+            <p>Learn about check-in procedures, boarding passes and airport arrival time.</p>
+        </div>
+
+        <div class="tip-card">
+            <div class="tip-icon">📄</div>
+            <h3>Travel Documents</h3>
+            <p>Keep your passport, visa and required travel documents ready.</p>
+        </div>
+
+        <div class="tip-card">
+            <div class="tip-icon">⏰</div>
+            <h3>Flight Timing</h3>
+            <p>Understand departure time, arrival time and connecting flight schedules.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="airlines-section">
+
+    <div class="airlines-heading">
+        <p>TRAVEL WITH COMFORT</p>
+        <h2>Popular Airlines</h2>
+        <span>Explore airlines for your next journey.</span>
+    </div>
+
+    <div class="airlines-container">
+
+        <div class="airline-card">
+            <div class="airline-logo">✈️</div>
+            <h3>Air India</h3>
+            <p>Domestic & International Flights</p>
+        </div>
+
+        <div class="airline-card">
+            <div class="airline-logo">✈️</div>
+            <h3>IndiGo</h3>
+            <p>Affordable Air Travel</p>
+        </div>
+
+        <div class="airline-card">
+            <div class="airline-logo">✈️</div>
+            <h3>Emirates</h3>
+            <p>International Travel</p>
+        </div>
+
+        <div class="airline-card">
+            <div class="airline-logo">✈️</div>
+            <h3>Qatar Airways</h3>
+            <p>Premium Travel Experience</p>
+        </div>
+
+        <div class="airline-card">
+            <div class="airline-logo">✈️</div>
+            <h3>Singapore Airlines</h3>
+            <p>International Connectivity</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="flight-faq">
+
+    <div class="faq-heading">
+        <p>NEED HELP?</p>
+        <h2>Frequently Asked Questions</h2>
+    </div>
+
+    <div class="faq-container">
+
+        <details>
+            <summary>How early should I reach the airport?</summary>
+            <p>For most international flights, passengers are advised to arrive around 3 hours before departure. For domestic flights, around 2 hours is commonly recommended. Always check your airline's instructions.</p>
+        </details>
+
+        <details>
+            <summary>What is cabin baggage?</summary>
+            <p>Cabin baggage is the luggage you carry with you inside the aircraft. Its size and weight limits depend on the airline.</p>
+        </details>
+
+        <details>
+            <summary>What is a connecting flight?</summary>
+            <p>A connecting flight means you change aircraft at an intermediate airport before reaching your final destination.</p>
+        </details>
+
+        <details>
+            <summary>Can I carry liquids on a flight?</summary>
+            <p>Liquid restrictions vary by airport and route. Check the relevant airport security rules before packing.</p>
+        </details>
+
+        <details>
+            <summary>What happens if my flight is delayed?</summary>
+            <p>Check your airline's official notifications for updated departure information and available assistance.</p>
+        </details>
+
+    </div>
+
+</section>
+
+    </main>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/auth-ui.js"></script>
+<script src="flights.js"></script>
+</body>
+</html>

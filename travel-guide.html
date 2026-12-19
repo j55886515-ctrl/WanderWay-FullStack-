@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="assets/js/site-ui.js" defer></script>
+    <script src="assets/js/api.js" defer></script>
+    <script src="assets/js/auth-ui.js" defer></script>
+    <title>WanderWay - Travel Guide</title>
+    <link rel="stylesheet" href="travel-guide.css">
+    <link rel="stylesheet" href="assets/css/site-ui.css">
+</head>
+
+<body>
+
+<header class="guide-header">
+    <h2 class="logo" aria-label="WanderWay home">Wander<span>Way</span></h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="packages.html">Packages</a>
+        <a href="tour-guides.html">Tour Guides</a>
+    </nav>
+</header>
+
+<section class="guide-hero">
+    <div class="hero-content">
+        <p class="hero-tag">YOUR JOURNEY STARTS HERE</p>
+        <h1>Discover the World<br>Beyond the Map.</h1>
+        <p>
+            Explore hidden gems, experience local cultures,
+            taste unforgettable food and travel smarter.
+        </p>
+<a href="#continents-section" class="explore-btn">Explore the Continents</a>    </div>
+</section>
+
+<!-- EXPLORE CONTINENTS -->
+
+<section class="continents-section" id="continents-section">
+
+    <div class="continents-heading">
+        <p>EXPLORE THE WORLD</p>
+        <h2>Every Place Has a Story</h2>
+        <span>Choose a continent and discover its countries.</span>
+    </div>
+
+    <div class="continent-grid">
+
+        <div class="continent-card asia-card"
+             onclick="showContinent('Asia')">
+            <div class="continent-info">
+                <span>01 / CONTINENT</span>
+                <h3>Asia</h3>
+                <p>Ancient traditions and vibrant adventures.</p>
+                <span>Explore Countries →</span>
+            </div>
+        </div>
+
+        <div class="continent-card europe-card"
+             onclick="showContinent('Europe')">
+            <div class="continent-info">
+                <span>02 / CONTINENT</span>
+                <h3>Europe</h3>
+                <p>Historic streets and timeless beauty.</p>
+                <span>Explore Countries →</span>
+            </div>
+        </div>
+
+        <div class="continent-card africa-card"
+             onclick="showContinent('Africa')">
+            <div class="continent-info">
+                <span>03 / CONTINENT</span>
+                <h3>Africa</h3>
+                <p>Wild landscapes and rich cultures.</p>
+                <span>Explore Countries →</span>
+            </div>
+        </div>
+
+        <div class="continent-card america-card"
+             onclick="showContinent('America')">
+            <div class="continent-info">
+                <span>04 / CONTINENT</span>
+                <h3>America</h3>
+                <p>Iconic cities and natural wonders.</p>
+                <span>Explore Countries →</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- COUNTRY DETAILS -->
+
+    <div class="continent-details" id="continentDetails" hidden>
+
+        <button class="close-continent"
+                onclick="closeContinent()">✕</button>
+
+        <p class="details-tag">DISCOVER MORE</p>
+
+        <h2 id="continentTitle"></h2>
+
+        <p id="continentDescription"></p>
+
+        <div class="country-list" id="countryList"></div>
+
+    </div>
+
+</section>
+
+<!-- FOOD AND CULTURE -->
+
+<section class="culture-section">
+
+    <div class="culture-heading">
+        <p>TASTE • TRADITIONS • EXPERIENCES</p>
+        <h2>Explore the World Through Culture</h2>
+        <span>Every destination has a flavour, a tradition and a story.</span>
+    </div>
+
+    <div class="culture-gallery">
+
+        <div class="culture-item culture-food">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1"
+                 alt="Delicious traditional food">
+            <div class="culture-caption">
+                <span>01 / FOOD</span>
+                <h3>Flavours Around the World</h3>
+            </div>
+        </div>
+
+        <div class="culture-item culture-tradition">
+            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e"
+                 alt="Traditional Japanese streets">
+            <div class="culture-caption">
+                <span>02 / TRADITIONS</span>
+                <h3>Stories of Every Culture</h3>
+            </div>
+        </div>
+
+        <div class="culture-item culture-festival">
+            <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3"
+                 alt="Colourful cultural festival">
+            <div class="culture-caption">
+                <span>03 / FESTIVALS</span>
+                <h3>Celebrate Local Life</h3>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+
+const continentData = {
+
+    Asia: {
+        description: "Discover the beauty, traditions and experiences of Asia.",
+        countries: [
+            "India", "Japan", "South Korea", "Thailand",
+            "China", "Singapore", "Malaysia", "Indonesia",
+            "Vietnam", "Maldives", "Nepal", "Sri Lanka"
+        ]
+    },
+
+    Europe: {
+        description: "Explore historic cities, beautiful architecture and scenic landscapes.",
+        countries: [
+            "France", "Italy", "Switzerland", "Germany",
+            "United Kingdom", "Spain", "Greece", "Netherlands",
+            "Portugal", "Austria", "Norway", "Iceland"
+        ]
+    },
+
+    Africa: {
+        description: "Experience incredible wildlife, landscapes and cultural heritage.",
+        countries: [
+            "Egypt", "Kenya", "South Africa", "Morocco",
+            "Tanzania", "Nigeria", "Ghana", "Ethiopia",
+            "Mauritius", "Namibia", "Uganda", "Botswana"
+        ]
+    },
+
+    America: {
+        description: "Discover vibrant cities, natural wonders and diverse cultures across North and South America.",
+        countries: [
+            "United States", "Canada", "Mexico", "Brazil",
+            "Argentina", "Peru", "Chile", "Colombia",
+            "Cuba", "Costa Rica", "Jamaica", "Ecuador"
+        ]
+    }
+
+};
+
+function showContinent(continent) {
+
+    const details = document.getElementById("continentDetails");
+    const title = document.getElementById("continentTitle");
+    const description = document.getElementById("continentDescription");
+    const countryList = document.getElementById("countryList");
+
+    title.textContent = continent;
+    description.textContent = continentData[continent].description;
+
+    countryList.innerHTML = "";
+
+    continentData[continent].countries.forEach(function(country) {
+
+        const countryItem = document.createElement("div");
+
+        countryItem.className = "country-item";
+        countryItem.textContent = country;
+
+        countryList.appendChild(countryItem);
+
+    });
+
+    details.hidden = false;
+
+    details.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+}
+
+function closeContinent() {
+
+    document.getElementById("continentDetails").hidden = true;
+
+}
+
+</script>
+
+<section class="travel-smart">
+
+    <div class="smart-heading">
+        <p>TRAVEL BETTER • EXPLORE SMARTER</p>
+        <h2>Make Every Journey Count</h2>
+        <span>A few smart travel habits can make your trip easier and more memorable.</span>
+    </div>
+
+    <div class="smart-grid">
+
+        <div class="smart-item">
+            <div class="smart-icon">✈️</div>
+            <h3>Plan Ahead</h3>
+            <p>Research your destination, check travel dates and prepare your itinerary before departure.</p>
+        </div>
+
+        <div class="smart-item">
+            <div class="smart-icon">🛂</div>
+            <h3>Travel Documents</h3>
+            <p>Keep your passport, visa, tickets and important travel documents ready.</p>
+        </div>
+
+        <div class="smart-item">
+            <div class="smart-icon">🌤️</div>
+            <h3>Check the Weather</h3>
+            <p>Understand the local climate and choose suitable clothes for your destination.</p>
+        </div>
+
+        <div class="smart-item">
+            <div class="smart-icon">💰</div>
+            <h3>Manage Your Budget</h3>
+            <p>Plan your expenses for accommodation, food, transport and sightseeing.</p>
+        </div>
+
+        <div class="smart-item">
+            <div class="smart-icon">🌍</div>
+            <h3>Respect Local Culture</h3>
+            <p>Learn about local traditions, customs and basic phrases before visiting.</p>
+        </div>
+
+        <div class="smart-item">
+            <div class="smart-icon">🎒</div>
+            <h3>Pack Smart</h3>
+            <p>Carry essential items, comfortable clothing and everything you need for your journey.</p>
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>

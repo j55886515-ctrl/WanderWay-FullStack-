@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="assets/js/site-ui.js" defer></script>
+    <title>WanderWay - Smart Trip Planner</title>
+    <link rel="stylesheet" href="smart-planner.css">
+    <link rel="stylesheet" href="assets/css/integration.css">
+    <script src="assets/js/api.js" defer></script>
+    <script src="assets/js/auth-ui.js" defer></script>
+    <script src="smart-planner.js" defer></script>
+    <link rel="stylesheet" href="assets/css/site-ui.css">
+</head>
+
+<body>
+
+    <header class="planner-header">
+        <a href="index.html" class="logo">Wander<span>Way</span></a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+            <a href="smart-planner.html" class="active">Smart Planner</a>
+        </nav>
+    </header>
+
+    <section class="planner-hero">
+        <p class="tagline">YOUR JOURNEY, YOUR WAY</p>
+        <h1>Plan Your Perfect Trip</h1>
+        <p>Tell us what you love. Let WanderWay help you plan your next adventure.</p>
+    </section>
+
+    <main class="planner-container">
+
+        <section class="planner-card">
+
+            <div class="section-title">
+                <span>01</span>
+                <div>
+                    <h2>Trip Details</h2>
+                    <p>Let's start with the basics.</p>
+                </div>
+            </div>
+
+            <form id="plannerForm">
+
+                <div class="form-group">
+                    <label for="destination">Where do you want to go?</label>
+                    <select id="destination" required>
+                        <option value="">Select your destination</option>
+                        <option value="France">France</option>
+                        <option value="Indonesia">Indonesia</option>
+                        <option value="Japan">Japan</option>
+                        <option value="Switzerland">Switzerland</option>
+                        <option value="South Korea">South Korea</option>
+                        <option value="Thailand">Thailand</option>
+                        <option value="India">India</option>
+                        <option value="Italy">Italy</option>
+                        <option value="United Kingdom">United Kingdom</option>
+                        <option value="Maldives">Maldives</option>
+                        <option value="Australia">Australia</option>
+                        <option value="Canada">Canada</option>
+                        <option value="Egypt">Egypt</option>
+                        <option value="Spain">Spain</option>
+                        <option value="New Zealand">New Zealand</option>
+                        <option value="UAE">UAE</option>
+<option value="Greece">Greece</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="duration">Trip Duration</label>
+                        <select id="duration" required>
+                            <option value="">Select duration</option>
+                            <option value="3">3 Days</option>
+                            <option value="5">5 Days</option>
+                            <option value="7">7 Days</option>
+                            <option value="10">10 Days</option>
+                            <option value="14">14 Days</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget">Your Budget (₹)</label>
+                        <select id="budget" required>
+                            <option value="">Select budget</option>
+                            <option value="30000">Under ₹30,000</option>
+                            <option value="50000">₹30,000 – ₹50,000</option>
+                            <option value="100000">₹50,000 – ₹1,00,000</option>
+                            <option value="200000">Above ₹1,00,000</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="travelType">What kind of trip do you prefer?</label>
+                    <select id="travelType" required>
+                        <option value="">Choose your travel style</option>
+                        <option value="adventure">Adventure & Exploration</option>
+                        <option value="relaxation">Relaxation & Beaches</option>
+                        <option value="culture">Culture & Heritage</option>
+                        <option value="nature">Nature & Mountains</option>
+                        <option value="city">City & Shopping</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="travelers">Number of Travelers</label>
+                    <select id="travelers" required>
+                        <option value="">Select travelers</option>
+                        <option value="1">1 Person</option>
+                        <option value="2">2 People</option>
+                        <option value="3">3 People</option>
+                        <option value="4">4 People</option>
+                        <option value="5">5+ People</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="plan-button">
+                    Generate My Trip Plan
+                </button>
+
+                <p id="plannerMessage" class="ww-message"></p>
+
+            </form>
+
+        </section>
+
+        <section id="resultSection" class="result-section" hidden>
+            <h2>Your Trip Suggestion</h2>
+            <div id="tripResult"></div>
+        </section>
+
+    </main>
+
+    <footer class="planner-footer">
+        <h2>Wander<span>Way</span></h2>
+        <p>Explore more. Worry less. Travel better.</p>
+        <p>© 2026 WanderWay. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

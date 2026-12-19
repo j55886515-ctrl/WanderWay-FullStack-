@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="assets/js/site-ui.js" defer></script>
+    <title>WanderWay - Saved Trips & Wishlist</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/integration.css">
+    <script src="assets/js/api.js" defer></script>
+    <script src="assets/js/auth-ui.js" defer></script>
+    <script src="assets/js/my-trips.js" defer></script>
+    <link rel="stylesheet" href="assets/css/site-ui.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <a href="index.html" class="logo" aria-label="WanderWay home">Wander<span>Way</span></a>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="smart-planner.html">Smart Planner</a>
+            <a href="profile.html">My Profile</a>
+        </nav>
+    </header>
+
+    <main class="ww-page">
+        <h1>Saved Trips &amp; Wishlist</h1>
+        <p>Your itineraries and favourite destinations, stored in your WanderWay account.</p>
+
+        <div class="ww-top-links">
+            <a href="smart-planner.html">Plan a New Trip →</a>
+            <a href="destinations.html">Explore Destinations →</a>
+            <a href="profile.html">My Profile →</a>
+        </div>
+
+        <p id="myTripsMessage" class="ww-message"></p>
+
+        <h2>My Saved Trips</h2>
+        <div id="tripsList" class="ww-list"></div>
+
+        <h2>My Wishlist</h2>
+        <div id="wishlistList" class="ww-list"></div>
+
+        <section id="tripDetail"></section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-bottom">
+            <p>© 2026 WanderWay. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

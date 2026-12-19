@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="assets/js/site-ui.js" defer></script>
+    <script src="assets/js/api.js" defer></script>
+    <script src="assets/js/auth-ui.js" defer></script>
+    <title>WanderWay - Travel Tools</title>
+    <link rel="stylesheet" href="travel-tools.css">
+    <link rel="stylesheet" href="assets/css/site-ui.css">
+</head>
+
+<body>
+
+<header class="tools-header">
+    <h2 class="logo" aria-label="WanderWay home">Wander<span>Way</span></h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="packages.html">Packages</a>
+        <a href="smart-planner.html">Smart Planner</a>
+        <a href="travel-guide.html">Travel Guide</a>
+    </nav>
+</header>
+
+<section class="tools-hero">
+    <div class="hero-content">
+        <p>TRAVEL SMARTER WITH WANDERWAY</p>
+        <h1>Your Journey,<br>Made Easier.</h1>
+        <span>Useful tools to plan, prepare and enjoy every adventure.</span>
+        <a href="#travel-tools" class="hero-btn">Explore Travel Tools</a>
+    </div>
+</section>
+
+<section class="tools-intro" id="travel-tools">
+    <p class="section-tag">YOUR TRAVEL COMPANION</p>
+    <h2>Everything You Need in One Place</h2>
+    <p>Plan your expenses, understand destinations and get ready for your next journey.</p>
+</section>
+
+<section class="tool-grid">
+
+    <div class="tool-card">
+        <div class="tool-icon">💱</div>
+        <h3>Currency Converter</h3>
+        <p>Convert between popular travel currencies using sample exchange rates.</p>
+
+        <div class="tool-form">
+            <label>Amount</label>
+            <input type="number" id="amount" placeholder="Enter amount" min="0">
+
+            <label>From Currency</label>
+            <select id="fromCurrency">
+                <option value="INR">Indian Rupee (INR)</option>
+                <option value="USD">US Dollar (USD)</option>
+                <option value="EUR">Euro (EUR)</option>
+                <option value="GBP">British Pound (GBP)</option>
+                <option value="JPY">Japanese Yen (JPY)</option>
+            </select>
+
+            <label>To Currency</label>
+            <select id="toCurrency">
+                <option value="USD">US Dollar (USD)</option>
+                <option value="INR">Indian Rupee (INR)</option>
+                <option value="EUR">Euro (EUR)</option>
+                <option value="GBP">British Pound (GBP)</option>
+                <option value="JPY">Japanese Yen (JPY)</option>
+            </select>
+
+            <button onclick="convertCurrency()">Convert Currency</button>
+            <p class="tool-result" id="currencyResult"></p>
+            <small>Sample rates only. Not live exchange rates.</small>
+        </div>
+    </div>
+
+    <div class="tool-card">
+        <div class="tool-icon">🌤️</div>
+        <h3>Weather Guide</h3>
+        <p>Explore general seasonal travel guidance for popular destinations.</p>
+
+        <div class="tool-form">
+            <label>Select Destination</label>
+            <select id="weatherPlace">
+                <option value="">Choose a destination</option>
+                <option value="Japan">Japan</option>
+                <option value="South Korea">South Korea</option>
+                <option value="Switzerland">Switzerland</option>
+                <option value="Thailand">Thailand</option>
+                <option value="France">France</option>
+                <option value="Maldives">Maldives</option>
+            </select>
+
+            <button onclick="showWeather()">View Travel Guide</button>
+            <div class="tool-result" id="weatherResult"></div>
+            <small>General seasonal information, not live forecasts.</small>
+        </div>
+    </div>
+
+    <div class="tool-card">
+        <div class="tool-icon">💰</div>
+        <h3>Travel Budget Calculator</h3>
+        <p>Estimate your total trip expenses before starting your journey.</p>
+
+        <div class="tool-form">
+            <label>Accommodation (₹)</label>
+            <input type="number" id="stayCost" placeholder="Enter amount" min="0">
+
+            <label>Food Expenses (₹)</label>
+            <input type="number" id="foodCost" placeholder="Enter amount" min="0">
+
+            <label>Transport (₹)</label>
+            <input type="number" id="transportCost" placeholder="Enter amount" min="0">
+
+            <label>Activities (₹)</label>
+            <input type="number" id="activityCost" placeholder="Enter amount" min="0">
+
+            <button onclick="calculateBudget()">Calculate Budget</button>
+            <p class="tool-result" id="budgetResult"></p>
+        </div>
+    </div>
+
+    <div class="tool-card">
+        <div class="tool-icon">🎒</div>
+        <h3>Packing Checklist</h3>
+        <p>Prepare your travel essentials and keep track of packed items.</p>
+
+        <div class="packing-list" id="packingList">
+
+            <label><input type="checkbox"> Passport / ID</label>
+            <label><input type="checkbox"> Travel Tickets</label>
+            <label><input type="checkbox"> Clothes</label>
+            <label><input type="checkbox"> Toiletries</label>
+            <label><input type="checkbox"> Phone Charger</label>
+            <label><input type="checkbox"> Medicines</label>
+            <label><input type="checkbox"> Travel Documents</label>
+            <label><input type="checkbox"> Wallet</label>
+            <label><input type="checkbox"> Camera</label>
+            <label><input type="checkbox"> Water Bottle</label>
+
+        </div>
+
+        <div class="packing-progress">
+            <div class="progress-track">
+                <div id="packingProgress"></div>
+            </div>
+            <p id="packingCount">0 of 10 items packed</p>
+        </div>
+
+        <button class="reset-btn" onclick="resetPacking()">Reset Checklist</button>
+    </div>
+
+</section>
+
+<section class="travel-reminder">
+    <div>
+        <p>WANDER MORE • WORRY LESS</p>
+        <h2>Every Great Journey Starts with Good Planning.</h2>
+        <span>Prepare well, travel confidently and create unforgettable memories.</span>
+    </div>
+    <a href="destinations.html">Explore Destinations →</a>
+</section>
+
+<footer class="tools-footer">
+    <h2 class="logo" aria-label="WanderWay home">Wander<span>Way</span></h2>
+    <p>Explore the world. Discover yourself.</p>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="packages.html">Packages</a>
+        <a href="contact.html">Contact</a>
+    </div>
+    <p class="copyright">© 2026 WanderWay. All Rights Reserved.</p>
+</footer>
+
+<script src="travel-tools.js"></script>
+
+</body>
+</html>
